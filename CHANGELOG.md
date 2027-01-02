@@ -1,3 +1,11 @@
+## 2.5.8 (2026-12-13)
+
+### Dependency updates
+
+- update dependency maven to v3.10.3 (#104) ([eb214](https://github.com/tomasbjerre/git-changelog-maven-plugin/commit/eb2148fa9607511) renovate[bot])  
+- update dependency se.bjurr.maven:bjurr-maven-plugin-parent to v1.4.0 (#103) ([e3a4f](https://github.com/tomasbjerre/git-changelog-maven-plugin/commit/e3a4f1c02a99165) renovate[bot])  
+- update dependency se.bjurr.gitchangelog:git-changelog-maven-plugin to v2.5.7 (#102) ([94a9f](https://github.com/tomasbjerre/git-changelog-maven-plugin/commit/94a9fda4675fb2b) renovate[bot])  
+- update dependency se.bjurr.gitchangelog:git-changelog-lib to v5.0.3 (#101) ([0f041](https://github.com/tomasbjerre/git-changelog-maven-plugin/commit/0f041a9d315d9ff) renovate[bot])  
 ## 2.5.7 (2026-12-01)
 
 ### Dependency updates
